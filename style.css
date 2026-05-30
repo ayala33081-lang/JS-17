@@ -1,0 +1,15 @@
+/* עיצוב כללי לטבלה */
+table {
+    border-collapse: collapse; /* גורם לגבולות להיראות כקו אחד ולא כפול */
+    margin: 20px auto;
+}
+
+/* עיצוב התאים - סעיף 1 ו-3 */
+td {
+    width: 50px;       /* רוחב 50 פיקסלים */
+    height: 50px;      /* גובה 50 פיקסלים */
+    border: 1px solid #ccc; /* גבול עדין לכל תא */
+    cursor: pointer;   /* שינוי הסמן ליד כשעוברים מעל */
+    border: 1px solid black; /* גבולות - סעיף 3 */
+}
+
